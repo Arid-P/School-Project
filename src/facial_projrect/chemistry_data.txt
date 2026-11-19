@@ -1,0 +1,210 @@
+# ==============================================================================
+# CHEMISTRY STUDIO DATABASE (chemistry_data.txt)
+# Pipe-delimited (|) plain-text database for Elements, Combinations,
+# Functional Groups, and Organic Reactions.
+# ==============================================================================
+
+[ELEMENTS]
+# Z | Symbol | Name | Group | Period | Category | Mass | IE1(kJ/mol) | EA(kJ/mol) | Radius(pm) | EN | Config
+1 | H | Hydrogen | 1 | 1 | nonmetal | 1.008 | 1312 | 73 | 53 | 2.20 | 1s1
+2 | He | Helium | 18 | 1 | noble | 4.003 | 2372 | 0 | 31 | 0.00 | 1s2
+3 | Li | Lithium | 1 | 2 | alkali | 6.94 | 520 | 60 | 167 | 0.98 | [He] 2s1
+4 | Be | Beryllium | 2 | 2 | alkaline | 9.012 | 899 | 0 | 112 | 1.57 | [He] 2s2
+5 | B | Boron | 13 | 2 | metalloid | 10.81 | 801 | 27 | 87 | 2.04 | [He] 2s2 2p1
+6 | C | Carbon | 14 | 2 | nonmetal | 12.011 | 1086 | 122 | 67 | 2.55 | [He] 2s2 2p2
+7 | N | Nitrogen | 15 | 2 | nonmetal | 14.007 | 1402 | 7 | 56 | 3.04 | [He] 2s2 2p3
+8 | O | Oxygen | 16 | 2 | nonmetal | 15.999 | 1314 | 141 | 48 | 3.44 | [He] 2s2 2p4
+9 | F | Fluorine | 17 | 2 | halogen | 18.998 | 1681 | 328 | 42 | 3.98 | [He] 2s2 2p5
+10 | Ne | Neon | 18 | 2 | noble | 20.180 | 2081 | 0 | 38 | 0.00 | [He] 2s2 2p6
+11 | Na | Sodium | 1 | 3 | alkali | 22.990 | 496 | 53 | 190 | 0.93 | [Ne] 3s1
+12 | Mg | Magnesium | 2 | 3 | alkaline | 24.305 | 738 | 0 | 145 | 1.31 | [Ne] 3s2
+13 | Al | Aluminium | 13 | 3 | post_trans | 26.982 | 578 | 42 | 118 | 1.61 | [Ne] 3s2 3p1
+14 | Si | Silicon | 14 | 3 | metalloid | 28.085 | 786 | 134 | 111 | 1.90 | [Ne] 3s2 3p2
+15 | P | Phosphorus | 15 | 3 | nonmetal | 30.974 | 1012 | 72 | 98 | 2.19 | [Ne] 3s2 3p3
+16 | S | Sulfur | 16 | 3 | nonmetal | 32.06 | 1000 | 200 | 88 | 2.58 | [Ne] 3s2 3p4
+17 | Cl | Chlorine | 17 | 3 | halogen | 35.45 | 1251 | 349 | 79 | 3.16 | [Ne] 3s2 3p5
+18 | Ar | Argon | 18 | 3 | noble | 39.948 | 1521 | 0 | 71 | 0.00 | [Ne] 3s2 3p6
+19 | K | Potassium | 1 | 4 | alkali | 39.098 | 419 | 48 | 243 | 0.82 | [Ar] 4s1
+20 | Ca | Calcium | 2 | 4 | alkaline | 40.078 | 590 | 2 | 194 | 1.00 | [Ar] 4s2
+21 | Sc | Scandium | 3 | 4 | transition | 44.956 | 633 | 18 | 184 | 1.36 | [Ar] 3d1 4s2
+22 | Ti | Titanium | 4 | 4 | transition | 47.867 | 659 | 8 | 176 | 1.54 | [Ar] 3d2 4s2
+23 | V | Vanadium | 5 | 4 | transition | 50.942 | 651 | 51 | 171 | 1.63 | [Ar] 3d3 4s2
+24 | Cr | Chromium | 6 | 4 | transition | 51.996 | 653 | 64 | 166 | 1.66 | [Ar] 3d5 4s1
+25 | Mn | Manganese | 7 | 4 | transition | 54.938 | 717 | 0 | 161 | 1.55 | [Ar] 3d5 4s2
+26 | Fe | Iron | 8 | 4 | transition | 55.845 | 762 | 15 | 156 | 1.83 | [Ar] 3d6 4s2
+27 | Co | Cobalt | 9 | 4 | transition | 58.933 | 760 | 64 | 152 | 1.88 | [Ar] 3d7 4s2
+28 | Ni | Nickel | 10 | 4 | transition | 58.693 | 737 | 112 | 149 | 1.91 | [Ar] 3d8 4s2
+29 | Cu | Copper | 11 | 4 | transition | 63.546 | 745 | 119 | 145 | 1.90 | [Ar] 3d10 4s1
+30 | Zn | Zinc | 12 | 4 | transition | 65.38 | 906 | 0 | 142 | 1.65 | [Ar] 3d10 4s2
+31 | Ga | Gallium | 13 | 4 | post_trans | 69.723 | 579 | 41 | 136 | 1.81 | [Ar] 3d10 4s2 4p1
+32 | Ge | Germanium | 14 | 4 | metalloid | 72.63 | 762 | 119 | 125 | 2.01 | [Ar] 3d10 4s2 4p2
+33 | As | Arsenic | 15 | 4 | metalloid | 74.922 | 947 | 78 | 114 | 2.18 | [Ar] 3d10 4s2 4p3
+34 | Se | Selenium | 16 | 4 | nonmetal | 78.971 | 941 | 195 | 103 | 2.55 | [Ar] 3d10 4s2 4p4
+35 | Br | Bromine | 17 | 4 | halogen | 79.904 | 1140 | 325 | 94 | 2.96 | [Ar] 3d10 4s2 4p5
+36 | Kr | Krypton | 18 | 4 | noble | 83.798 | 1351 | 0 | 88 | 3.00 | [Ar] 3d10 4s2 4p6
+37 | Rb | Rubidium | 1 | 5 | alkali | 85.468 | 403 | 47 | 265 | 0.82 | [Kr] 5s1
+38 | Sr | Strontium | 2 | 5 | alkaline | 87.62 | 549 | 5 | 219 | 0.95 | [Kr] 5s2
+39 | Y | Yttrium | 3 | 5 | transition | 88.906 | 600 | 30 | 212 | 1.22 | [Kr] 4d1 5s2
+40 | Zr | Zirconium | 4 | 5 | transition | 91.224 | 640 | 41 | 206 | 1.33 | [Kr] 4d2 5s2
+41 | Nb | Niobium | 5 | 5 | transition | 92.906 | 652 | 86 | 198 | 1.60 | [Kr] 4d4 5s1
+42 | Mo | Molybdenum | 6 | 5 | transition | 95.95 | 684 | 72 | 190 | 2.16 | [Kr] 4d5 5s1
+43 | Tc | Technetium | 7 | 5 | transition | 98.0 | 702 | 53 | 183 | 1.90 | [Kr] 4d5 5s2
+44 | Ru | Ruthenium | 8 | 5 | transition | 101.07 | 710 | 101 | 178 | 2.20 | [Kr] 4d7 5s1
+45 | Rh | Rhodium | 9 | 5 | transition | 102.91 | 720 | 110 | 173 | 2.28 | [Kr] 4d8 5s1
+46 | Pd | Palladium | 10 | 5 | transition | 106.42 | 804 | 54 | 169 | 2.20 | [Kr] 4d10
+47 | Ag | Silver | 11 | 5 | transition | 107.87 | 731 | 126 | 165 | 1.93 | [Kr] 4d10 5s1
+48 | Cd | Cadmium | 12 | 5 | transition | 112.41 | 868 | 0 | 161 | 1.69 | [Kr] 4d10 5s2
+49 | In | Indium | 13 | 5 | post_trans | 114.82 | 558 | 29 | 156 | 1.78 | [Kr] 4d10 5s2 5p1
+50 | Sn | Tin | 14 | 5 | post_trans | 118.71 | 709 | 107 | 145 | 1.96 | [Kr] 4d10 5s2 5p2
+51 | Sb | Antimony | 15 | 5 | metalloid | 121.76 | 834 | 103 | 133 | 2.05 | [Kr] 4d10 5s2 5p3
+52 | Te | Tellurium | 16 | 5 | metalloid | 127.60 | 869 | 190 | 123 | 2.10 | [Kr] 4d10 5s2 5p4
+53 | I | Iodine | 17 | 5 | halogen | 126.90 | 1008 | 295 | 115 | 2.66 | [Kr] 4d10 5s2 5p5
+54 | Xe | Xenon | 18 | 5 | noble | 131.29 | 1170 | 0 | 108 | 2.60 | [Kr] 4d10 5s2 5p6
+55 | Cs | Cesium | 1 | 6 | alkali | 132.91 | 376 | 46 | 298 | 0.79 | [Xe] 6s1
+56 | Ba | Barium | 2 | 6 | alkaline | 137.33 | 503 | 14 | 253 | 0.89 | [Xe] 6s2
+57 | La | Lanthanum | 3 | 6 | lanthanide | 138.91 | 538 | 48 | 195 | 1.10 | [Xe] 5d1 6s2
+58 | Ce | Cerium | 4 | 8 | lanthanide | 140.12 | 534 | 50 | 185 | 1.12 | [Xe] 4f1 5d1 6s2
+59 | Pr | Praseodymium | 5 | 8 | lanthanide | 140.91 | 527 | 50 | 247 | 1.13 | [Xe] 4f3 6s2
+60 | Nd | Neodymium | 6 | 8 | lanthanide | 144.24 | 533 | 50 | 206 | 1.14 | [Xe] 4f4 6s2
+61 | Pm | Promethium | 7 | 8 | lanthanide | 145.0 | 540 | 50 | 205 | 1.13 | [Xe] 4f5 6s2
+62 | Sm | Samarium | 8 | 8 | lanthanide | 150.36 | 545 | 50 | 238 | 1.17 | [Xe] 4f6 6s2
+63 | Eu | Europium | 9 | 8 | lanthanide | 151.96 | 547 | 50 | 231 | 1.20 | [Xe] 4f7 6s2
+64 | Gd | Gadolinium | 10 | 8 | lanthanide | 157.25 | 593 | 50 | 233 | 1.20 | [Xe] 4f7 5d1 6s2
+65 | Tb | Terbium | 11 | 8 | lanthanide | 158.93 | 566 | 50 | 225 | 1.20 | [Xe] 4f9 6s2
+66 | Dy | Dysprosium | 12 | 8 | lanthanide | 162.50 | 573 | 50 | 228 | 1.22 | [Xe] 4f10 6s2
+67 | Ho | Holmium | 13 | 8 | lanthanide | 164.93 | 581 | 50 | 226 | 1.23 | [Xe] 4f11 6s2
+68 | Er | Erbium | 14 | 8 | lanthanide | 167.26 | 589 | 50 | 226 | 1.24 | [Xe] 4f12 6s2
+69 | Tm | Thulium | 15 | 8 | lanthanide | 168.93 | 597 | 50 | 222 | 1.25 | [Xe] 4f13 6s2
+70 | Yb | Ytterbium | 16 | 8 | lanthanide | 173.05 | 603 | 50 | 222 | 1.10 | [Xe] 4f14 6s2
+71 | Lu | Lutetium | 17 | 8 | lanthanide | 174.97 | 524 | 50 | 217 | 1.27 | [Xe] 4f14 5d1 6s2
+72 | Hf | Hafnium | 4 | 6 | transition | 178.49 | 659 | 0 | 208 | 1.30 | [Xe] 4f14 5d2 6s2
+73 | Ta | Tantalum | 5 | 6 | transition | 180.95 | 761 | 31 | 200 | 1.50 | [Xe] 4f14 5d3 6s2
+74 | W | Tungsten | 6 | 6 | transition | 183.84 | 770 | 79 | 193 | 2.36 | [Xe] 4f14 5d4 6s2
+75 | Re | Rhenium | 7 | 6 | transition | 186.21 | 760 | 14 | 188 | 1.90 | [Xe] 4f14 5d5 6s2
+76 | Os | Osmium | 8 | 6 | transition | 190.23 | 840 | 106 | 185 | 2.20 | [Xe] 4f14 5d6 6s2
+77 | Ir | Iridium | 9 | 6 | transition | 192.22 | 880 | 151 | 180 | 2.20 | [Xe] 4f14 5d7 6s2
+78 | Pt | Platinum | 10 | 6 | transition | 195.08 | 870 | 205 | 177 | 2.28 | [Xe] 4f14 5d9 6s1
+79 | Au | Gold | 11 | 6 | transition | 196.97 | 890 | 223 | 174 | 2.54 | [Xe] 4f14 5d10 6s1
+80 | Hg | Mercury | 12 | 6 | transition | 200.59 | 1007 | 0 | 171 | 2.00 | [Xe] 4f14 5d10 6s2
+81 | Tl | Thallium | 13 | 6 | post_trans | 204.38 | 589 | 19 | 156 | 1.62 | [Xe] 4f14 5d10 6s2 6p1
+82 | Pb | Lead | 14 | 6 | post_trans | 207.2 | 716 | 35 | 154 | 2.33 | [Xe] 4f14 5d10 6s2 6p2
+83 | Bi | Bismuth | 15 | 6 | post_trans | 208.98 | 703 | 91 | 143 | 2.02 | [Xe] 4f14 5d10 6s2 6p3
+84 | Po | Polonium | 16 | 6 | post_trans | 209.0 | 812 | 183 | 135 | 2.00 | [Xe] 4f14 5d10 6s2 6p4
+85 | At | Astatine | 17 | 6 | halogen | 210.0 | 890 | 270 | 127 | 2.20 | [Xe] 4f14 5d10 6s2 6p5
+86 | Rn | Radon | 18 | 6 | noble | 222.0 | 1037 | 0 | 120 | 2.20 | [Xe] 4f14 5d10 6s2 6p6
+87 | Fr | Francium | 1 | 7 | alkali | 223.0 | 380 | 44 | 348 | 0.70 | [Rn] 7s1
+88 | Ra | Radium | 2 | 7 | alkaline | 226.0 | 509 | 10 | 283 | 0.90 | [Rn] 7s2
+89 | Ac | Actinium | 3 | 7 | actinide | 227.0 | 499 | 34 | 195 | 1.10 | [Rn] 6d1 7s2
+90 | Th | Thorium | 4 | 9 | actinide | 232.04 | 587 | 50 | 180 | 1.30 | [Rn] 6d2 7s2
+91 | Pa | Protactinium | 5 | 9 | actinide | 231.04 | 568 | 50 | 180 | 1.50 | [Rn] 5f2 6d1 7s2
+92 | U | Uranium | 6 | 9 | actinide | 238.03 | 598 | 50 | 175 | 1.38 | [Rn] 5f3 6d1 7s2
+93 | Np | Neptunium | 7 | 9 | actinide | 237.0 | 605 | 50 | 175 | 1.36 | [Rn] 5f4 6d1 7s2
+94 | Pu | Plutonium | 8 | 9 | actinide | 244.0 | 585 | 50 | 175 | 1.28 | [Rn] 5f6 7s2
+95 | Am | Americium | 9 | 9 | actinide | 243.0 | 578 | 50 | 175 | 1.30 | [Rn] 5f7 7s2
+96 | Cm | Curium | 10 | 9 | actinide | 247.0 | 581 | 50 | 176 | 1.30 | [Rn] 5f7 6d1 7s2
+97 | Bk | Berkelium | 11 | 9 | actinide | 247.0 | 601 | 50 | 176 | 1.30 | [Rn] 5f9 7s2
+98 | Cf | Californium | 12 | 9 | actinide | 251.0 | 608 | 50 | 176 | 1.30 | [Rn] 5f10 7s2
+99 | Es | Einsteinium | 13 | 9 | actinide | 252.0 | 619 | 50 | 176 | 1.30 | [Rn] 5f11 7s2
+100 | Fm | Fermium | 14 | 9 | actinide | 257.0 | 627 | 50 | 176 | 1.30 | [Rn] 5f12 7s2
+101 | Md | Mendelevium | 15 | 9 | actinide | 258.0 | 635 | 50 | 176 | 1.30 | [Rn] 5f13 7s2
+102 | No | Nobelium | 16 | 9 | actinide | 259.0 | 642 | 50 | 176 | 1.30 | [Rn] 5f14 7s2
+103 | Lr | Lawrencium | 17 | 9 | actinide | 266.0 | 470 | 50 | 176 | 1.30 | [Rn] 5f14 7s2 7p1
+104 | Rf | Rutherfordium | 4 | 7 | transition | 267.0 | 580 | 0 | 150 | 1.30 | [Rn] 5f14 6d2 7s2
+105 | Db | Dubnium | 5 | 7 | transition | 268.0 | 665 | 0 | 149 | 1.50 | [Rn] 5f14 6d3 7s2
+106 | Sg | Seaborgium | 6 | 7 | transition | 269.0 | 757 | 0 | 148 | 1.70 | [Rn] 5f14 6d4 7s2
+107 | Bh | Bohrium | 7 | 7 | transition | 270.0 | 740 | 0 | 141 | 1.80 | [Rn] 5f14 6d5 7s2
+108 | Hs | Hassium | 8 | 7 | transition | 277.0 | 730 | 0 | 134 | 1.90 | [Rn] 5f14 6d6 7s2
+109 | Mt | Meitnerium | 9 | 7 | transition | 278.0 | 800 | 0 | 129 | 2.00 | [Rn] 5f14 6d7 7s2
+110 | Ds | Darmstadtium | 10 | 7 | transition | 281.0 | 960 | 0 | 128 | 2.10 | [Rn] 5f14 6d8 7s2
+111 | Rg | Roentgenium | 11 | 7 | transition | 282.0 | 1020 | 151 | 121 | 2.20 | [Rn] 5f14 6d9 7s2
+112 | Cn | Copernicium | 12 | 7 | transition | 285.0 | 1155 | 0 | 122 | 2.00 | [Rn] 5f14 6d10 7s2
+113 | Nh | Nihonium | 13 | 7 | post_trans | 286.0 | 705 | 66 | 136 | 1.80 | [Rn] 5f14 6d10 7s2 7p1
+114 | Fl | Flerovium | 14 | 7 | post_trans | 289.0 | 824 | 0 | 143 | 1.90 | [Rn] 5f14 6d10 7s2 7p2
+115 | Mc | Moscovium | 15 | 7 | post_trans | 290.0 | 538 | 35 | 162 | 2.00 | [Rn] 5f14 6d10 7s2 7p3
+116 | Lv | Livermorium | 16 | 7 | post_trans | 293.0 | 663 | 75 | 175 | 2.00 | [Rn] 5f14 6d10 7s2 7p4
+117 | Ts | Tennessine | 17 | 7 | halogen | 294.0 | 743 | 166 | 165 | 2.10 | [Rn] 5f14 6d10 7s2 7p5
+118 | Og | Oganesson | 18 | 7 | noble | 294.0 | 860 | 5 | 157 | 0.00 | [Rn] 5f14 6d10 7s2 7p6
+
+[COMBINATIONS]
+# Comma-Sorted Symbols | Compound Name | Balanced Equation | Notes
+H,O | Water (H2O) / Hydrogen Peroxide (H2O2) | 2H2 + O2 -> 2H2O (Polar Covalent, Bent 104.5 deg) | Universal polar solvent; exothermic synthesis.
+Cl,Na | Sodium Chloride (NaCl) | 2Na + Cl2 -> 2NaCl (Ionic Crystal Lattice) | Electron transfer from Group 1 metal to Group 17 halogen.
+C,H | Methane (CH4) / Hydrocarbons | C + 2H2 -> CH4 (sp3 Tetrahedral 109.5 deg) | Base alkane of organic chemistry.
+C,O | Carbon Dioxide (CO2) / Carbon Monoxide (CO) | C + O2 -> CO2 (sp Linear 180 deg) | Acidic oxide; forms H2CO3 in water.
+H,N | Ammonia (NH3) | N2 + 3H2 <-> 2NH3 (Haber Process, Fe catalyst) | Trigonal pyramidal Lewis base with 1 lone pair.
+Cl,H | Hydrogen Chloride / Hydrochloric Acid (HCl) | H2 + Cl2 -> 2HCl (Strong Mineral Acid) | Ionizes completely in aqueous solution.
+Fe,O | Iron(III) Oxide / Rust (Fe2O3) | 4Fe + 3O2 -> 2Fe2O3 (Redox Oxidation) | Transition metal oxide.
+H,O,S | Sulfuric Acid (H2SO4) | SO3 + H2O -> H2SO4 (Contact Process) | Strong diprotic acid & dehydrating agent.
+H,N,O | Nitric Acid (HNO3) | 4NO2 + O2 + 2H2O -> 4HNO3 (Ostwald Process) | Powerful oxidizing acid used in nitration.
+C,H,O | Alcohols / Aldehydes / Carboxylic Acids | 6CO2 + 6H2O -> C6H12O6 + 6O2 | Forms oxygenated organic functional groups (-OH, -CHO, -COOH).
+C,H,N | Amines (R-NH2) / Nitriles (R-CN) | R-X + NH3 -> R-NH2 + HX | Basic organic nitrogen derivatives.
+Ca,O | Quicklime / Calcium Oxide (CaO) | 2Ca + O2 -> 2CaO (Basic Oxide) | Reacts with water to yield slaked lime Ca(OH)2.
+Cl,Mg | Magnesium Chloride (MgCl2) | Mg + Cl2 -> MgCl2 (Ionic Halide) | Divalent alkaline earth halide.
+Al,O | Alumina / Aluminium Oxide (Al2O3) | 4Al + 3O2 -> 2Al2O3 (Amphoteric Oxide) | Dissolves in both acids and bases.
+H,Na,O | Sodium Hydroxide / Caustic Soda (NaOH) | 2Na + 2H2O -> 2NaOH + H2 | Strong alkali base for saponification & SN2.
+K,Mn,O | Potassium Permanganate (KMnO4) | Mn(+7) Strong Oxidizing Agent | Purple oxidizer; converts alkenes to diols & alcohols to acids.
+
+[FUNCTIONAL_GROUPS]
+# Code | Name | Formula | IUPAC Suffix | IR Peak | Example
+ALKANE | Alkane (C-C single) | R-CH2-CH3 | -ane | 2850-2960 cm^-1 (C-H) | Ethane (CH3-CH3)
+ALKENE | Alkene (C=C double) | R-CH=CH2 | -ene | 1620-1680 cm^-1 (C=C) | Ethene (CH2=CH2)
+ALKYNE | Alkyne (C#C triple) | R-C#CH | -yne | 2100-2260 cm^-1 (C#C) | Ethyne (HC#CH)
+HALOALKANE | Haloalkane (Alkyl Halide) | R-X (X=F,Cl,Br,I) | halo- | 500-800 cm^-1 (C-X) | Bromoethane (C2H5Br)
+ALCOHOL | Alcohol (-OH Hydroxyl) | R-CH2-OH | -ol | 3200-3550 cm^-1 (broad O-H) | Ethanol (CH3CH2OH)
+PHENOL | Phenol (Ar-OH) | C6H5-OH | -phenol | 3200-3500 cm^-1 + Ar C=C | Phenol (Hydroxybenzene)
+ETHER | Ether (R-O-R' Alkoxy) | R-O-R' | alkoxy- | 1050-1150 cm^-1 (C-O) | Diethyl Ether (C2H5OC2H5)
+ALDEHYDE | Aldehyde (-CHO Carbonyl) | R-CH=O | -al | 1720-1740 cm^-1 (C=O) | Ethanal (CH3CHO)
+KETONE | Ketone (R-CO-R' Carbonyl) | R-C(=O)-R' | -one | 1705-1725 cm^-1 (C=O) | Propanone / Acetone
+CARBOXYLIC | Carboxylic Acid (-COOH) | R-C(=O)-OH | -oic acid | 1710 cm^-1 (C=O) + broad O-H | Ethanoic Acid (CH3COOH)
+ESTER | Ester (R-COO-R') | R-C(=O)-O-R' | -oate | 1735-1750 cm^-1 (C=O) | Ethyl Ethanoate
+ACYL_CL | Acyl Chloride (-COCl) | R-C(=O)-Cl | -oyl chloride | 1790-1815 cm^-1 (C=O) | Ethanoyl Chloride
+AMINE | Amine (-NH2 Amino) | R-NH2 | -amine | 3300-3500 cm^-1 (N-H) | Ethanamine (C2H5NH2)
+AMIDE | Amide (-CONH2) | R-C(=O)-NH2 | -amide | 1650-1690 cm^-1 (C=O) | Ethanamide (CH3CONH2)
+NITRILE | Nitrile / Cyanide (-C#N) | R-C#N | -nitrile | 2210-2260 cm^-1 (C#N) | Ethanenitrile (CH3CN)
+NITRO | Nitro Compound (-NO2) | R-NO2 | nitro- | 1520 & 1350 cm^-1 (N=O) | Nitrobenzene (C6H5NO2)
+
+[REACTIONS]
+# FG_Code | Reagent | Product | Equation | Mechanism
+ALKANE | Cl2 / hv (UV) | Chloroalkane | CH3CH3 + Cl2 --(hv)--> CH3CH2Cl + HCl | Free Radical Substitution
+ALKANE | O2 / Heat | CO2 + H2O | 2C2H6 + 7O2 -> 4CO2 + 6H2O + Heat | Complete Combustion
+ALKENE | Br2 / CCl4 | Vicinal Dibromide (Decolourizes Br2) | R-CH=CH2 + Br2 -> R-CH(Br)-CH2Br | Electrophilic Anti Addition
+ALKENE | HBr (Markovnikov) | 2-Bromoalkane (Major) | R-CH=CH2 + HBr -> R-CH(Br)-CH3 | Carbocation Intermediate Addition
+ALKENE | HBr + Peroxide | 1-Bromoalkane (Anti-Markovnikov) | R-CH=CH2 + HBr --(ROOR)--> R-CH2-CH2Br | Kharasch Free Radical Addition
+ALKENE | KMnO4 (Cold Dil.) | Vicinal Diol (Baeyer's Test) | R-CH=CH2 + H2O + [O] -> R-CH(OH)-CH2(OH) | Syn Hydroxylation
+ALKENE | O3 then Zn/H2O | Aldehydes / Ketones (Ozonolysis) | R-CH=CH-R' --(1.O3, 2.Zn/H2O)--> R-CHO + R'-CHO | Reductive Ozonolysis Cleavage
+ALKYNE | HgSO4 / H2SO4 | Methyl Ketone / Ethanal | R-C#CH + H2O --(Hg2+/H+)--> R-CO-CH3 | Kucherov Hydration via Enol
+ALKYNE | NaNH2 / NH3(l) | Sodium Alkynide | R-C#CH + NaNH2 -> R-C#C(-)Na(+) + NH3 | Terminal Alkyne Deprotonation
+ALKYNE | H2 / Lindlar | Cis-Alkene | R-C#C-R' + H2 --(Lindlar)--> cis-R-CH=CH-R' | Partial Syn Hydrogenation
+HALOALKANE | Aq. KOH / NaOH | Primary Alcohol (R-OH) | R-CH2-Br + OH-(aq) -> R-CH2-OH + Br- | Nucleophilic Substitution (SN2)
+HALOALKANE | Alc. KOH (Heat) | Alkene (Zaitsev Major) | R-CH2-CH2-Br + KOH(alc) -> R-CH=CH2 + KBr + H2O | Beta-Elimination (E2)
+HALOALKANE | Mg / Dry Ether | Grignard Reagent (R-MgX) | R-Br + Mg --(Dry Ether)--> R-MgBr | Organometallic Insertion
+HALOALKANE | Na / Dry Ether | Symmetrical Higher Alkane (R-R) | 2R-Br + 2Na --(Dry Ether)--> R-R + 2NaBr | Wurtz Coupling Reaction
+ALCOHOL | PCC / CH2Cl2 | Aldehyde (Controlled Oxidation) | R-CH2-OH --(PCC)--> R-CHO | Selective Oxidation
+ALCOHOL | KMnO4 / H+ (Heat) | Carboxylic Acid (-COOH) | R-CH2-OH + 2[O] -> R-COOH + H2O | Complete Exhaustive Oxidation
+ALCOHOL | R'-COOH / H2SO4 | Fruity Ester (R'-COOR) | R-OH + R'-COOH <-> R'-COO-R + H2O | Fischer Esterification
+ALCOHOL | Lucas (ZnCl2/HCl) | Alkyl Chloride (Turbidity Test) | R-OH + HCl --(ZnCl2)--> R-Cl + H2O | SN1 Carbocation (3 deg immediate)
+PHENOL | Br2 / H2O | 2,4,6-Tribromophenol (White ppt) | C6H5OH + 3Br2(aq) -> C6H2Br3OH + 3HBr | Electrophilic Aromatic Substitution
+PHENOL | CHCl3 + NaOH | Salicylaldehyde (Ortho-CHO) | C6H5OH + CHCl3 + 3NaOH -> o-HO-C6H4-CHO | Reimer-Tiemann Formylation
+PHENOL | CO2 + NaOH then H+ | Salicylic Acid (o-HO-C6H4-COOH) | C6H5ONa + CO2 --(400K, 4-7 atm)--> Salicylic Acid | Kolbe-Schmitt Reaction
+PHENOL | Zn Dust (Heat) | Benzene (C6H6) | C6H5OH + Zn -> C6H6 + ZnO | Deoxygenation Reduction
+ETHER | HI (Cold Conc.) | Alkyl Iodide + Alcohol | R-O-R' + HI -> R-I + R'-OH | Acidic Ether Cleavage (SN2/SN1)
+ALDEHYDE | Tollens' [Ag(NH3)2]+ | Silver Mirror + Carboxylate | R-CHO + 2[Ag(NH3)2]+ + 3OH- -> RCOO- + 2Ag(s) | Mild Oxidation (Tollens Test)
+ALDEHYDE | NaBH4 or LiAlH4 | Primary Alcohol (R-CH2OH) | R-CHO + 2[H] -> R-CH2-OH | Nucleophilic Hydride Reduction
+ALDEHYDE | Dil. NaOH | Beta-Hydroxy Aldehyde (Aldol) | 2CH3CHO --(Dil. NaOH)--> CH3-CH(OH)-CH2-CHO | Aldol Condensation
+ALDEHYDE | Conc. NaOH (No a-H) | Alcohol + Carboxylate Salt | 2HCHO + Conc. NaOH -> CH3OH + HCOONa | Cannizzaro Disproportionation
+ALDEHYDE | Zn-Hg / Conc. HCl | Alkane (R-CH3) | R-CHO + 4[H] --(Zn-Hg/HCl)--> R-CH3 + H2O | Clemmensen Deoxygenation
+KETONE | NaBH4 / EtOH | Secondary Alcohol (R-CH(OH)-R') | R-CO-R' + 2[H] -> R-CH(OH)-R' | Nucleophilic Hydride Reduction
+KETONE | I2 + NaOH (Methyl) | Yellow Iodoform ppt (CHI3) | R-CO-CH3 + 3I2 + 4NaOH -> CHI3(s) + RCOONa | Haloform Reaction
+KETONE | R''-MgBr then H3O+ | Tertiary Alcohol (3 deg R3C-OH) | R-CO-R' + R''MgBr -> R-C(OH)(R'')(R') | Grignard Nucleophilic Addition
+CARBOXYLIC | NaHCO3 (Aq.) | CO2 Brisk Effervescence + RCOONa | R-COOH + NaHCO3 -> R-COONa + CO2(g) + H2O | Carboxylic Acid Diagnostic Test
+CARBOXYLIC | LiAlH4 / Ether | Primary Alcohol (R-CH2OH) | R-COOH + 4[H] --(LiAlH4)--> R-CH2OH + H2O | Strong Hydride Reduction
+CARBOXYLIC | SOCl2 | Acyl Chloride (R-COCl) | R-COOH + SOCl2 -> R-COCl + SO2(g) + HCl(g) | Nucleophilic Acyl Substitution
+ESTER | NaOH (Aq. Heat) | Soap/Carboxylate Salt + Alcohol | R-COOR' + NaOH -> R-COONa + R'-OH | Saponification (Base Hydrolysis)
+ESTER | DIBAL-H (-78 C) | Aldehyde (R-CHO) + R'OH | R-COOR' + DIBAL-H -> R-CHO + R'OH | Partial Low-Temp Reduction
+ACYL_CL | H2 / Pd-BaSO4 | Aldehyde (R-CHO) | R-COCl + H2 --(Pd/BaSO4)--> R-CHO + HCl | Rosenmund Reduction
+AMINE | CHCl3 + Alc. KOH | Isocyanide (Foul Smell - 1 deg Test) | R-NH2 + CHCl3 + 3KOH -> R-N#C + 3KCl + 3H2O | Carbylamine Reaction
+AMINE | NaNO2 + HCl (0-5 C) | Diazonium Salt (Ar-N2+Cl-) / Alcohol | Ar-NH2 + HNO2 + HCl -> Ar-N2(+)Cl(-) + 2H2O | Diazotization
+AMIDE | Br2 + 4NaOH | Primary Amine with 1 less Carbon | R-CONH2 + Br2 + 4NaOH -> R-NH2 + Na2CO3 + 2NaBr | Hoffmann Bromamide Degradation
+NITRILE | H3O+ (Complete) | Carboxylic Acid (R-COOH) | R-C#N + 2H2O + H+ -> R-COOH + NH4+ | Acid-Catalyzed Nitrile Hydrolysis
+NITRILE | SnCl2 / HCl then H2O | Aldehyde (R-CHO) | R-C#N + SnCl2 + HCl -> [R-CH=NH] -> R-CHO | Stephen Aldehyde Reduction
+NITRO | Sn / HCl or Fe / HCl | Primary Amine (Ar-NH2) | C6H5NO2 + 6[H] --(Sn/HCl)--> C6H5NH2 + 2H2O | Nitro Reduction
