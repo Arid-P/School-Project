@@ -1,16 +1,25 @@
 [project]
 name = "facial-projrect"
 version = "0.1.0"
-description = "Add your description here"
+description = "Real-time computer vision suite for visual attention tracking, gesture mouse control, age estimation, and interactive chemistry modeling."
 readme = "README.md"
 authors = [
     { name = "Arid-P", email = "aridamanpatel.srijan@gmail.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "mediapipe>=1.2.3",
+    "numpy>=2.5.5",
+    "pyautogui>=0.9.54",
+    "pynput>=1.8.2",
+]
 
 [project.scripts]
 facial-projrect = "facial_projrect:main"
+study-monitor = "facial_projrect.study_monitor:main"
+hand-mouse = "facial_projrect.hand_mouse:main"
+age-determiner = "facial_projrect.age_determiner:main"
+chem-studio = "facial_projrect.chem:main"
 
 [build-system]
 requires = ["uv_build>=0.12.17,<0.13.0"]
