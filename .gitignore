@@ -59,5 +59,6 @@ study_monitor_report.html
 .DS_Store
 .idea/
 .vscode/
+.vscode
 *.swp
 *.swo
