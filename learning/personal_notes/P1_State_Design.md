@@ -16,9 +16,9 @@
       upgrades: list[str] = field(default_factory=list)
   ```
 
-- **``:** 
+- **`time.time()`:** It is a depended on wall. It can be affected by the Network Time Protocol (NTP), Manual changes, etc. This can result in negative elapsed time, (`t_f - t_i - (-ve)` or `t_now < t_previous`). Simply a wall clock for the computer. This can be used for human, databases or log.
 
-- **``:** 
+- **`time.monotonic()`:** It returns fractional seconds (time) from some fixed reference (arbitrary, fixed internal clock reference point) like time when the system booted up. This helps us solve the negative elapsed time problem. Use this for frame ates, timeouts, intervals, etc
 
 - **``:** 
 
