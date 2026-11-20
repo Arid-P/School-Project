@@ -1,0 +1,23 @@
+# Phase 2: OpenCV (`cv2`) Core & Interactive HUD Rendering
+
+## Goal
+- Complete all the atoms in  
+
+## What I built
+- Nothing yet
+
+## What actually clicked
+- **``:** 
+
+- **``:** 
+
+- **``:** 
+
+- **``:** 
+
+
+## What I struggled with
+- Nothing yet
+
+## Open questions / revisit later
+- None
