@@ -46,3 +46,29 @@ t_last = t_now
 - **Question 3:** Correct. Higher $\alpha$ weighs the noisy instantaneous frame delta at 90%, causing jitter.
 
 **Outcome:** RTM-01.03 Achieved (Pass).
+
+---
+
+## Atom RTM-01.04 Verification (Finite State Machine in OOP)
+**Date:** 2026-11-21
+
+### Questions / Challenge
+1. **State Bug Analysis:** In the following code, what subtle bug happens if `transition_to()` does not update `self.state_enter_time`?
+```python
+def transition_to(self, new_state: TurretState):
+    self.state = new_state
+```
+2. **FSM Code Challenge:** Write a complete minimal class `TrafficLight` with states `GREEN` and `RED`:
+   - `GREEN` must automatically transition to `RED` after 2.0 seconds.
+   - `RED` must automatically transition to `GREEN` after 1.0 second.
+   - Include `__init__`, `transition_to`, and an `update()` method that performs the timer checks.
+
+### Learner Response (Verbatim)
+1. `If state_enter_time isnt updated then the elapsed time wll be incorrect as elapsed time is time spend in a singkle state, buton not updating it, the elapsed time becomes the total time fo rthe which th FSM has been active for. The next update call the elapsed time will be completely wrong, so it will break from thqat point on.`
+2. Code created in `learning/examples/traffic_fsm.py` (initially had consecutive `if` cascade causing 0-duration RED, fixed with `elif` and `return self.transition_to(...)`).
+
+### Evaluation
+- **Question 1:** Correct. Failing to reset `state_enter_time` causes immediate false timeouts in subsequent states.
+- **Challenge 2:** Correct. Bug diagnosed and fixed. Script verified live: GREEN runs for ~2.1s, transitions to RED, RED runs for ~1.2s, transitions back to GREEN.
+
+**Outcome:** RTM-01.04 Achieved (Pass).
