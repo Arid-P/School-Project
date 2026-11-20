@@ -6,7 +6,7 @@ Complete all the atoms in
 
 ## What I built
 
-Nothing yet
+- A traffic light FSM.
 
 ## What actually clicked
 
@@ -145,9 +145,42 @@ Nothing yet
 
     ```
 
-- **``:** 
+- **Sliding Windows via `collections.deque`:**
+  - In Python, a list is a contiguous dynamic array. Calling pop(0) forces the CPU to shift all 100 remaining elements one slot to the left in memory. Doing this every frame in a 60 FPS loop causes unnecessary CPU churn and cache thrashing.
+  - To solve this we use `deque` with the argument `maxlen=N`. This parameter helps us auto discard. E.g., consider `deque(maxlen=5)`, will give us a queue where at any instance maximum 5 elements can be present. So after reaching 5 elements, if a new element ia appended at the end, automatically pops the first item in $O(1)$ time.
 
-- **``:** 
+- **`The Two Window Patterns`:**
+  1. **Sample-Count Window (Fixed Size):** We use this when we have to say find average of last N values (ticks.frames).
+
+        ```python
+        from collections import deque
+
+        window = deque(maxlen=5)
+        for x in [10, 20, 30, 40, 50, 60, 70]:
+            window.append(x)
+
+        print(list(window))  # [30, 40, 50, 60, 70] (10 and 20 were auto-evicted)
+        avg = sum(window) / len(window)  # 50.0
+        ```
+
+  2. **Time-Evicted Window (Fixed Duration):** Used when we want the values (frames) that occurred in last $T$ seconds, irrespective of whether it be 5 or 500.
+
+        ```python
+        from collections import deque
+        import time
+
+        # Store tuples of (timestamp, value)
+        time_window = deque()
+        MAX_AGE_SECONDS = 3.0
+
+        def add_metric(val: float):
+            now = time.monotonic()
+            time_window.append((now, val))
+            
+            # Evict items older than MAX_AGE_SECONDS from the left
+            while time_window and (now - time_window[0][0]) > MAX_AGE_SECONDS:
+                time_window.popleft()  # O(1) eviction
+        ```
 
 ## What I struggled with
 

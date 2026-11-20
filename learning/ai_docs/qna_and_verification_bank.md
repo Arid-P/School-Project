@@ -72,3 +72,33 @@ def transition_to(self, new_state: TurretState):
 - **Challenge 2:** Correct. Bug diagnosed and fixed. Script verified live: GREEN runs for ~2.1s, transitions to RED, RED runs for ~1.2s, transitions back to GREEN.
 
 **Outcome:** RTM-01.04 Achieved (Pass).
+
+---
+
+## Atom RTM-01.05 Verification (Sliding Windows via `deque`)
+**Date:** 2026-11-21
+
+### Questions / Challenge
+1. **Complexity Check:** What is the Big-O time complexity of `list.pop(0)` versus `deque.popleft()`?
+2. **Edge Case Guard:** If you calculate rolling average using `avg = sum(window) / len(window)`, what runtime exception can occur on tick 0 if the loop runs before any samples are added, and how do you write the safe 1-liner?
+3. **Trace the Output:** What does `list(d)` print after this code runs?
+```python
+from collections import deque
+
+d = deque([1, 2, 3], maxlen=3)
+d.append(4)
+d.append(5)
+print(list(d))
+```
+
+### Learner Response (Verbatim)
+1. `O(n), O(1)`
+2. `ZeroDivisionError. Just check if window or if len(window) > 0`
+3. `[3, 4, 5]`
+
+### Evaluation
+- **Question 1:** Correct ($O(N)$ vs $O(1)$).
+- **Question 2:** Correct (`ZeroDivisionError`; guarded via `if window` or ternary `sum(window)/len(window) if window else 0.0`).
+- **Question 3:** Correct (`[3, 4, 5]`).
+
+**Outcome:** RTM-01.05 Achieved (Pass).
