@@ -1,3 +1,6 @@
+lazy import sys
+lazy import pytest
+
 from dataclasses import dataclass
 from enum import Enum, auto
 from time import monotonic, sleep
@@ -6,7 +9,7 @@ from collections import deque
 from icecream import ic
 
 ic.disable()
-tick_count = 200_000
+tick_count = 20
 fps = 30.0
 
 
@@ -18,8 +21,8 @@ class PomodoroStatus(Enum):
 
 @dataclass
 class PomodoroConfig:
-    work_duration: int
-    break_duration: int
+    work_duration: float
+    break_duration: float
     target_fps: float = fps
 
 
@@ -43,22 +46,34 @@ class Pomodoro:
         self.status = new_status
         self.status_enter_time = monotonic()
 
-    def update(self, toogle_pause: bool = False):
-        now = monotonic()
-        time_elapsed: float = now - self.status_enter_time
+    def update(self, toggle_pause: bool = False) -> None:
+        now: float = monotonic()
 
-        if toogle_pause:
-            if self.status != PomodoroStatus.PAUSED:
-                self.pause_start_time = monotonic()
+        if toggle_pause:  # You toggle a switch
+            if self.status != PomodoroStatus.PAUSED:  # Entering PAUSED
+                self.previous_status = self.status
+                self.pause_start_time = now
                 self.status = PomodoroStatus.PAUSED
-            else:
+                print("  >> [PAUSED]")
+                return
+            else:  # Resuming from PAUSED
+                pause_duration = now - self.pause_start_time
+                self.status_enter_time += pause_duration
+                self.status = self.previous_status
+                print(f"  >> [RESUMED -> {self.status.name}]")
+                return
 
-        
+        # 2. While paused, do not advance state transitions
+        if self.status == PomodoroStatus.PAUSED:
+            return
+
+        # 3. Normal timer-driven transitions for WORK and SHORT_BREAK
+        time_elapsed = now - self.status_enter_time
         if self.status == PomodoroStatus.WORK:
             if time_elapsed >= self.config.work_duration:
                 return self.transition_to(PomodoroStatus.SHORT_BREAK)
-            
-        if self.status == PomodoroStatus.SHORT_BREAK:
+
+        elif self.status == PomodoroStatus.SHORT_BREAK:
             if time_elapsed >= self.config.break_duration:
                 return self.transition_to(PomodoroStatus.WORK)
 
@@ -69,8 +84,8 @@ def main() -> None:
     pomodoro = Pomodoro(status=PomodoroStatus.WORK, duration_config=duration_config)
 
     time_needed_fps: float = 1 / fps
-    t_last_tick = 0.0
-    
+    t_last_tick = monotonic()
+
     for tick in range(tick_count):
         now = monotonic()
         elapsed: float = now - pomodoro.status_enter_time
@@ -86,10 +101,40 @@ def main() -> None:
         dt = t_now - t_last_tick
         t_last_tick = t_now
 
-        pomodoro.last_times.append(dt)  
+        pomodoro.last_times.append(dt)
 
         time_extra_fps: float = time_needed_fps - dt
         sleep(time_extra_fps if time_extra_fps > 0 else 0)
+
+
+# --- Pytest Test Functions ---
+# Implemented by AGY
+def test_initial_state():
+    cfg = PomodoroConfig(work_duration=2, break_duration=1)
+    pomo = Pomodoro(PomodoroStatus.WORK, cfg)
+    assert pomo.status == PomodoroStatus.WORK
+
+
+def test_pause_and_resume():
+    cfg = PomodoroConfig(work_duration=2, break_duration=1)
+    pomo = Pomodoro(PomodoroStatus.WORK, cfg)
+
+    # Toggle pause on
+    pomo.update(toggle_pause=True)
+    assert pomo.status == PomodoroStatus.PAUSED
+
+    # Toggle pause off
+    pomo.update(toggle_pause=True)
+    assert pomo.status == PomodoroStatus.WORK
+
+
+def test_work_to_break_transition():
+    cfg = PomodoroConfig(work_duration=0.1, break_duration=0.1)
+    pomo = Pomodoro(PomodoroStatus.WORK, cfg)
+
+    sleep(0.12)  # wait past work_duration
+    pomo.update()
+    assert pomo.status == PomodoroStatus.SHORT_BREAK
 
 
 if __name__ == "__main__":

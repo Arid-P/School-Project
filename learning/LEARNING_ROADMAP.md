@@ -1,6 +1,7 @@
 # 00 — Computer Vision & Real-Time AI: Master Learning Roadmap
 
-**Document Version:** 2.0 · **Date:** 2026-11-20  
+**Document Version:** 2.1 · **Date:** 2026-11-23  
+*Changelog v2.1:* Switched Phase 1 test requirement from `unittest` to `pytest` per learner preference for modern, boilerplate-free test suites; updated project path references to `school_project`.  
 **Target:** Master the prerequisites to understand, debug, maintain, and extend the senior's `facial-projrect` repository ([`study_monitor.py`](file:///home/hp/facial_projrect/src/facial_projrect/study_monitor.py), [`hand_mouse.py`](file:///home/hp/facial_projrect/src/facial_projrect/hand_mouse.py), [`age_determiner.py`](file:///home/hp/facial_projrect/src/facial_projrect/age_determiner.py), [`chem.py`](file:///home/hp/facial_projrect/src/facial_projrect/chem.py)).  
 **Learner Reference:** Calibrated against canonical profile `~/Programing-Workspace/Journey_Docs/01_LEARNER_PROFILE.md`.  
 **Status:** Master plan for self-study and peer onboarding.
@@ -96,7 +97,7 @@ Phase 6: Codebase Integration & Feature Extension
   2. Runs a continuous terminal loop paced by `time.monotonic()`.
   3. Transitions between `WORK`, `SHORT_BREAK`, and `PAUSED` states based on elapsed time.
   4. Records rolling average loop tick frequency ($dt$) over the last 100 ticks using a `deque`.
-  5. Includes a `--self-test` flag with 3 `unittest` test cases proving state transitions trigger at exact thresholds.
+  5. Includes a `--self-test` mode or `pytest` test suite with 3 test cases proving state transitions trigger at exact thresholds.
 
 ---
 

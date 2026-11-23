@@ -102,3 +102,31 @@ print(list(d))
 - **Question 3:** Correct (`[3, 4, 5]`).
 
 **Outcome:** RTM-01.05 Achieved (Pass).
+
+---
+
+## Phase 1 Capstone Build Verification (`practice/phase1_pomo_fsm.py`)
+**Date:** 2026-11-23
+
+### Build Specification & Acceptance Criteria
+1. Configuration using `@dataclass`.
+2. Monotonic loop pacing and instantaneous $dt$.
+3. FSM with `WORK`, `SHORT_BREAK`, and `PAUSED` states using baseline shift for pause resumption.
+4. Moving average loop frequency via `deque(maxlen=100)`.
+5. 3 unit test cases executed via `pytest`.
+
+### Verification Output
+Command: `uv run pytest learning/practice/phase1_pomo_fsm.py`
+```text
+============================= test session starts ==============================
+platform linux -- Python 3.15.0rc2, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/hp/school_project
+configfile: pyproject.toml
+collecting ... collected 3 items                                                              
+
+learning/practice/phase1_pomo_fsm.py ...                                 [100%]
+
+============================== 3 passed in 0.23s ===============================
+```
+
+**Outcome:** Capstone Build Cleared & Phase 1 Complete (Pass).
